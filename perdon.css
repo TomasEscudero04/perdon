@@ -1,0 +1,68 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #333;
+}
+
+.rata{
+    margin-top: 2rem;
+}
+.buttons {
+    margin-top: 2rem;
+    position: relative; 
+}
+
+button {
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#si-btn {
+    background-color: #4CAF50;
+    color: white;
+    margin-right: 10px;
+}
+
+#si-btn:hover {
+    background-color: #45a049;
+}
+
+#no-btn {
+    background-color: #f44336;
+    color: white;
+    position: absolute;
+    transition: transform 0.5s ease-out;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2.5rem; /* Reduce el tamaño del título en pantallas pequeñas */
+    }
+
+    button {
+        font-size: 1.2rem; /* Reduce el tamaño de fuente de los botones */
+        padding: 0.8rem 1.5rem; /* Reduce el padding de los botones */
+    }
+
+    #no-btn {
+        position: relative; /* Cambia a posición relativa para que se muestre en línea */
+        margin-top: 10px; /* Mueve el botón "No" debajo del botón "Sí" */
+    }
+}
